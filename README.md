@@ -82,7 +82,7 @@ rajnish/
 
 ```bash
 git clone <repository-url>
-cd rajnish
+cd rahul
 ```
 
 ### 2. Setup Backend
